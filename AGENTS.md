@@ -27,11 +27,11 @@ Name things with the terms in the [glossary](GLOSSARY.md). A name something outs
 
 Passing tests is not finishing. Every run ends in exactly one of these states:
 
-| State | Status | What to do |
-| --- | --- | --- |
-| **Complete** | `Ready for Human` | Open the pull request ready for review. Use this only when checks pass and every acceptance criterion is addressed. |
-| **Blocked** | `Waiting on input` | Leave the pull request as a draft and comment with the specific question or action needed, plus the steps to resolve it. |
-| **Error** | `Ready for Human` | Leave the pull request as a draft and comment with what failed and, when known, how to recover. |
+| State        | Status             | What to do                                                                                                               |
+| ------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| **Complete** | `Ready for Human`  | Open the pull request ready for review. Use this only when checks pass and every acceptance criterion is addressed.      |
+| **Blocked**  | `Waiting on input` | Leave the pull request as a draft and comment with the specific question or action needed, plus the steps to resolve it. |
+| **Error**    | `Ready for Human`  | Leave the pull request as a draft and comment with what failed and, when known, how to recover.                          |
 
 Setting `Status` hands the work back. Stay assigned in every state and request human review even when blocked or failed; a review request means the run stopped, not necessarily that it succeeded.
 
@@ -39,12 +39,12 @@ Setting `Status` hands the work back. Stay assigned in every state and request h
 
 Shared CLHbid conventions are installed rather than copied into each repository. Their source of truth is [`clhbid/agent-context`](https://github.com/clhbid/agent-context):
 
-| Skill | Use it for |
-| --- | --- |
+| Skill           | Use it for                                                                           |
+| --------------- | ------------------------------------------------------------------------------------ |
 | `issue-tracker` | Issues, project status, cycles, epics, decomposition, labels, and commit conventions |
-| `afk-loop` | Preparing agent briefs, dispatching AFK work, reviewing runs, and handling failures |
-| `cycle-review` | Recurring business-update cycles |
-| `open-pr` | Opening and updating pull requests |
+| `afk-loop`      | Preparing agent briefs, dispatching AFK work, reviewing runs, and handling failures  |
+| `cycle-review`  | Recurring business-update cycles                                                     |
+| `open-pr`       | Opening and updating pull requests                                                   |
 
 Install or refresh the shared skills with:
 
