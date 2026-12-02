@@ -11,6 +11,10 @@ This file contains agent-specific workflow guidance. Keep repository-specific en
 3. Assign the issue to yourself — or to the person you are operating as — if it is unclaimed, then set its CLHbid Delivery `Status` to `In progress`. Use the `issue-tracker` skill.
 4. Work from the issue's agent brief. If its acceptance criteria leave a consequential decision unresolved, stop and ask one specific question rather than guessing.
 
+## Domain docs
+
+Name things with the terms in the [glossary](GLOSSARY.md). A name something outside the code depends on is renamed together with what depends on it.
+
 ## Before finishing work
 
 1. Review the change for clarity, maintainability, fitness for purpose, and unnecessary duplication.
